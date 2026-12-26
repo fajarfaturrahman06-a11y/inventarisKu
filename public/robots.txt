@@ -1,0 +1,4 @@
+# InventarisKu adalah aplikasi internal di balik login:
+# mesin pencari tidak perlu mengindeks halamannya.
+User-agent: *
+Disallow: /
